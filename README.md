@@ -1,8 +1,8 @@
 # One Line, 2027
 
-[![One Line, 2027](https://make.fun/badge/u-coral-puffin-64-5894-one-line-2027-20187d89.svg?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-one-line-2027-20187d89)](https://make.fun/c/u-coral-puffin-64-5894-one-line-2027-20187d89)
-[![Rank](https://make.fun/badge/Auuuaa/u-coral-puffin-64-5894-one-line-2027-20187d89-entry/rank.svg?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-one-line-2027-20187d89)](https://make.fun/c/u-coral-puffin-64-5894-one-line-2027-20187d89)
-[![Reward](https://make.fun/badge/Auuuaa/u-coral-puffin-64-5894-one-line-2027-20187d89-entry/reward.svg?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-one-line-2027-20187d89)](https://make.fun/c/u-coral-puffin-64-5894-one-line-2027-20187d89)
+[![make.fun · u-coral-puffin-64-5894-one-line-2027-20187d89](https://make.fun/badge/u-coral-puffin-64-5894-one-line-2027-20187d89.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-one-line-2027-20187d89?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-one-line-2027-20187d89)
+[![rank](https://make.fun/badge/u-coral-puffin-64-5894-one-line-2027-20187d89/Auuuaa/u-coral-puffin-64-5894-one-line-2027-20187d89-entry/rank.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-one-line-2027-20187d89/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-one-line-2027-20187d89)
+[![reward](https://make.fun/badge/u-coral-puffin-64-5894-one-line-2027-20187d89/Auuuaa/u-coral-puffin-64-5894-one-line-2027-20187d89-entry/reward.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-one-line-2027-20187d89?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-one-line-2027-20187d89)
 
 One sharp sentence predicting Bitcoin in 2027 — a call with a spine, not a forecast memo.
 
